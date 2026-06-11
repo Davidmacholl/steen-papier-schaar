@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 24px;
+}
+
+.streak-melding {
+    background-color: #fff8e1;
+    border: 1px solid #f0c040;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-size: 14px;
+    color: #7a5c00;
+    margin-bottom: 24px;
+    display: none;
+}
+
+.speelveld {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.speler-blok {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.speler-blok .naam {
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+}
+
+.keuze-box {
+    width: 140px;
+    height: 140px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #bbb;
+}
+
+.keuze-box.actief {
+    color: #333;
+    border-color: #999;
+}
+
+.vs-tekst {
+    font-size: 22px;
+    font-weight: bold;
+    color: #aaa;
+}
+
+.uitkomst {
+    font-size: 18px;
+    font-weight: bold;
+    height: 28px;
+    margin-bottom: 24px;
+}
+
+.gewonnen {
+    color: #2e7d32;
+}
+
+.verloren {
+    color: #c62828;
+}
+
+.gelijkspel {
+    color: #e65100;
+}
+
+.scoreboard {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px 40px;
+    margin-bottom: 30px;
+    text-align: center;
+    width: 320px;
+}
+
+.scoreboard h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #999;
+    margin-bottom: 16px;
+}
+
+.score-rij {
+    display: flex;
+    justify-content: space-around;
+}
+
+.score-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.score-item .getal {
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+}
+
+.score-item .label {
+    font-size: 12px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.knoppen {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #555;
+}

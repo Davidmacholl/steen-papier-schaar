@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steen Papier Schaar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Steen, Papier, Schaar</h1>
+
+    <div class="streak-melding" id="streak-melding"></div>
+
+    <div class="speelveld">
+        <div class="speler-blok">
+            <span class="naam">Ik</span>
+            <div class="keuze-box" id="human-box">?</div>
+        </div>
+        <span class="vs-tekst">vs</span>
+        <div class="speler-blok">
+            <span class="naam">Computer</span>
+            <div class="keuze-box" id="computer-box">?</div>
+        </div>
+    </div>
+
+    <div class="uitkomst" id="result"></div>
+
+    <div class="scoreboard">
+        <h2>Scoreboard</h2>
+        <div class="score-rij">
+            <div class="score-item">
+                <span class="getal" id="score-win">0</span>
+                <span class="label">Win</span>
+            </div>
+            <div class="score-item">
+                <span class="getal" id="score-draw">0</span>
+                <span class="label">Draw</span>
+            </div>
+            <div class="score-item">
+                <span class="getal" id="score-loss">0</span>
+                <span class="label">Loss</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="knoppen">
+        <button id="steen">Steen</button>
+        <button id="papier">Papier</button>
+        <button id="schaar">Schaar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
